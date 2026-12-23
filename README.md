@@ -1,4 +1,4 @@
-# Produk UMKM Pesisir — Tipe C
+# Produk UMKM Pesisir Tipe C
 
 Halaman katalog interaktif untuk Praktikum Perancangan Web (minggu 9–15), Tipe C: **Katalog Produk UMKM Pesisir**. Dibuat dengan HTML5 semantik, CSS eksternal, dan JavaScript native tanpa pustaka atau framework.
 
