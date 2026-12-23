@@ -1,0 +1,7 @@
+# Berkas deliverable lokal yang tidak disertakan di repositori
+desain-ui/
+screenshots/
+
+# Berkas sistem
+Thumbs.db
+.DS_Store

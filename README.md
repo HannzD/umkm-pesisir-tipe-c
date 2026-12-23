@@ -23,18 +23,7 @@ Lalu buka `http://localhost:8000`.
 - **Umpan balik berhasil** di halaman setelah data valid (tanpa mengirim ke server), dengan tombol **Kirim pesan lain**.
 - Navigasi `Produk`, `Harga`, `Pesan` selalu terlihat di semua ukuran layar, tanpa tombol hamburger.
 
-## Desain UI (JPG dalam satu ZIP)
-
-Desain antarmuka dipisah menjadi tiga gambar JPG dan dibungkus dalam satu ZIP:
-
-- **`desain-ui/desain-ui-responsif.zip`** — berisi:
-  - `desain-ui-desktop.jpg` (1440 × 900)
-  - `desain-ui-tablet.jpg` (768 × 1024)
-  - `desain-ui-hp.jpg` (390 × 844)
-
-File JPG yang sama juga tersedia terpisah di folder `desain-ui/`. Sumber desain statis ada di `desain-ui/sumber/`.
-
-## Isi folder
+## Isi repositori
 
 | Berkas / folder | Keterangan |
 |-----------------|------------|
@@ -42,9 +31,9 @@ File JPG yang sama juga tersedia terpisah di folder `desain-ui/`. Sumber desain 
 | `css/style.css` | Lembar gaya eksternal: token warna, tipografi, tata letak, komponen, media query (3 kolom → 2 kolom → 1 kolom), dan penanda fokus. |
 | `js/script.js` | Pencarian, filter kategori, reset, pesan tanpa hasil, validasi formulir, umpan balik berhasil, dan tahun footer otomatis. |
 | `assets/logo.svg` | Ikon tab browser (favicon) bergaya biru tua dan kuning. |
-| `desain-ui/` | Tiga gambar desain UI (JPG), satu berkas ZIP berisi ketiganya, serta sumber desain di `sumber/`. |
-| `screenshots/` | Tiga tangkapan layar halaman penuh: `desktop-1440.png`, `tablet-768.png`, `mobile-390.png`. |
 | `docs/catatan-pemeriksaan.md` | Catatan singkat fitur JavaScript dan hasil pemeriksaan. |
+
+> Berkas desain UI (`desain-ui/`) dan tangkapan layar (`screenshots/`) tidak disertakan dalam repositori ini dan disimpan terpisah di folder lokal.
 
 ## Ringkasan pemeriksaan
 
