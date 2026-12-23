@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog interaktif UMKM Pesisir: kerupuk gonggong, sambal bilis, dan keripik kelapa. Cari produk, pilih kategori, lihat harga, dan kirim pertanyaan pemesanan.">
+  <meta name="theme-color" content="#19374f">
+  <title>UMKM Pesisir — Produk UMKM Pesisir</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda">UMKM Pesisir</a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="#produk">Produk</a>
+        <a href="#daftar-produk">Harga</a>
+        <a href="#pemesanan">Pesan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <!-- Bagian pembuka -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Produk UMKM Pesisir</h1>
+        <p class="hero-lead">Pilih produk lokal dan temukan cara memesannya.</p>
+        <a class="btn btn--accent" href="#produk">Lihat produk</a>
+      </div>
+    </section>
+
+    <!-- Ringkasan -->
+    <section class="section intro" id="ringkasan" aria-labelledby="ringkasan-title">
+      <div class="container">
+        <h2 id="ringkasan-title">Ringkasan</h2>
+        <p>Tersedia 3 produk dalam 2 kategori, camilan dan bumbu, dengan harga mulai Rp20.000. Untuk memesan, isi formulir di bagian bawah halaman.</p>
+      </div>
+    </section>
+
+    <!-- Produk -->
+    <section class="section products" id="produk" aria-labelledby="produk-title">
+      <div class="container">
+        <h2 id="produk-title">Produk kami</h2>
+
+        <div class="catalog-toolbar">
+          <div class="search-field">
+            <label for="search-input">Cari produk</label>
+            <div class="search-wrap">
+              <input type="search" id="search-input" name="cari" placeholder="Contoh: sambal" autocomplete="off">
+              <button type="button" class="search-clear" id="search-clear" aria-label="Hapus kata kunci pencarian" hidden>&times;</button>
+            </div>
+          </div>
+
+          <div class="filter-field">
+            <label for="filter-kategori">kategori</label>
+            <select id="filter-kategori" name="kategori">
+              <option value="semua">Semua</option>
+              <option value="camilan">Camilan</option>
+              <option value="bumbu">Bumbu</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn-reset" id="reset-filter">Reset</button>
+        </div>
+
+        <p class="sr-only" id="result-status" role="status" aria-live="polite" aria-atomic="true">Menampilkan 3 dari 3 produk.</p>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="camilan">
+            <h3 class="product-name">Kerupuk gonggong</h3>
+            <span class="badge badge--camilan">Camilan</span>
+            <p class="product-desc">Olahan laut dalam kemasan 100 gram.</p>
+          </article>
+
+          <article class="product-card" data-category="bumbu">
+            <h3 class="product-name">Sambal bilis</h3>
+            <span class="badge badge--bumbu">Bumbu</span>
+            <p class="product-desc">Sambal ikan bilis dalam kemasan 150 gram.</p>
+          </article>
+
+          <article class="product-card" data-category="camilan">
+            <h3 class="product-name">Keripik kelapa</h3>
+            <span class="badge badge--camilan">Camilan</span>
+            <p class="product-desc">Camilan kelapa dalam kemasan 100 gram.</p>
+          </article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>Produk tidak ditemukan</h3>
+          <p>Belum ada produk yang cocok dengan pencarian atau kategori yang dipilih. Coba kata kunci lain atau tampilkan semua produk.</p>
+          <button type="button" class="btn btn--dark" id="empty-reset">Tampilkan semua produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabel daftar produk -->
+    <section class="section table-section" id="daftar-produk" aria-labelledby="daftar-title">
+      <div class="container">
+        <h2 id="daftar-title">Daftar produk</h2>
+
+        <div class="table-wrap">
+          <table class="price-table">
+            <caption>Daftar produk UMKM Pesisir beserta ukuran dan harga</caption>
+            <thead>
+              <tr>
+                <th scope="col">Produk</th>
+                <th scope="col" class="col-size">Ukuran</th>
+                <th scope="col" class="col-price">Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Kerupuk gonggong</th>
+                <td class="col-size">100 g</td>
+                <td class="col-price">Rp25.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Sambal bilis</th>
+                <td class="col-size">150 g</td>
+                <td class="col-price">Rp30.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Keripik kelapa</th>
+                <td class="col-size">100 g</td>
+                <td class="col-price">Rp20.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir minat -->
+    <section class="section contact" id="pemesanan" aria-labelledby="form-title">
+      <div class="container">
+        <h2 id="form-title">Formulir minat</h2>
+
+        <div class="form-wrap">
+          <form id="interest-form" novalidate>
+            <p class="form-alert" id="form-alert" role="alert" hidden></p>
+
+            <div class="field" data-field="nama">
+              <label for="nama">Nama</label>
+              <input class="form-control" type="text" id="nama" name="nama" autocomplete="name" required aria-describedby="nama-error">
+              <p class="field-error" id="nama-error"></p>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="email">Email</label>
+              <input class="form-control" type="email" id="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error"></p>
+            </div>
+
+            <div class="field" data-field="topik">
+              <label for="topik">Topik</label>
+              <select class="form-control" id="topik" name="topik" required aria-describedby="topik-error">
+                <option value="">Pilih topik</option>
+                <option value="pemesanan">Pemesanan</option>
+                <option value="informasi produk">Informasi produk</option>
+                <option value="kemitraan">Kemitraan</option>
+              </select>
+              <p class="field-error" id="topik-error"></p>
+            </div>
+
+            <div class="field" data-field="pesan">
+              <label for="pesan">Pesan</label>
+              <textarea class="form-control" id="pesan" name="pesan" rows="6" maxlength="500" required aria-describedby="pesan-error"></textarea>
+              <p class="field-error" id="pesan-error"></p>
+            </div>
+
+            <button type="submit" class="btn btn--dark">Kirim pesan</button>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1" hidden>
+            <h3 id="success-title">Terima kasih!</h3>
+            <p id="success-text"></p>
+            <p class="success-note">Data pada formulir ini hanya simulasi praktikum dan tidak dikirim ke server.</p>
+            <button type="button" class="btn btn--dark" id="success-new">Kirim pesan lain</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="tahun">2026</span> UMKM Pesisir. Data simulasi praktikum.</p>
+    </div>
+  </footer>
+</body>
+</html>
